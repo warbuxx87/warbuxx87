@@ -18,7 +18,7 @@ I run my day-to-day engineering through a team of AI agents: one lead session th
 
 | Project | What it does |
 |---|---|
-| 🤖 **[claude-code-agent-team](https://github.com/warbuxx87/claude-code-agent-team)** | Cost-aware multi-agent setup for Claude Code: scout (Haiku), builder, researcher, reviewer and writer (Sonnet), architect (Opus), plus domain specialists. Includes an installer, a validator and CI |
+| <img src="https://cdn.simpleicons.org/claude/D97757" width="16" height="16" alt="" /> **[Claude Code agent team](https://github.com/warbuxx87/claude-code-agent-team)** | Cost-aware multi-agent setup for Claude Code: scout (Haiku), builder, researcher, reviewer and writer (Sonnet), architect (Opus), plus domain specialists. Includes an installer, a validator and CI |
 
 ### 🛠️ What I've built
 
@@ -51,6 +51,7 @@ Most of this work lives in private repositories. The commit history shows on my 
 <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
 <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets" />
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" />
+<img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:185FA5,100:0d1117&height=100&section=footer" width="100%" alt="" />
