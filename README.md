@@ -19,7 +19,7 @@ I run my day-to-day engineering through a team of AI agents: one lead session th
 | Project | What it does |
 |---|---|
 | <img src="https://cdn.simpleicons.org/claude/D97757" width="16" height="16" alt="" /> **[Claude Code agent team](https://github.com/warbuxx87/claude-code-agent-team)** | Cost-aware multi-agent setup for Claude Code: scout (Haiku), builder, researcher, reviewer and writer (Sonnet), architect (Opus), plus domain specialists. Includes an installer, a validator and CI |
-| <img src="https://cdn.simpleicons.org/homeassistant/18BCF2" width="16" height="16" alt="" /> **[Home Assistant config](https://github.com/warbuxx87/home-assistant-config)** | Automations, blueprints and dashboards for a real smart home: power-cut snapshot and restore, away mode, AC guardrails, vacancy lighting and live-price energy costs. YAML-linted in CI |
+| <img src="https://cdn.simpleicons.org/homeassistant/18BCF2" width="16" height="16" alt="" /> **[Home Assistant config](https://github.com/warbuxx87/home-assistant-config)** | Automations, blueprints and dashboards for a real 120-bulb smart home: power-cut recovery (Hue bulbs restore their own on/off state, rogue TVs switched off from a list that survives restarts), away mode, night power saving, AC guardrails, vacancy lighting and live-price energy costs. YAML-linted in CI |
 | <img src="https://cdn.simpleicons.org/philipshue/0065D3" width="16" height="16" alt="" /> **[hue-fleet](https://github.com/warbuxx87/hue-fleet)** | Command-line tool for managing 100+ Philips Hue bulbs at once: power-on behavior that survives power cuts, whole-house on/off as one Zigbee broadcast with verification, snapshots and paced bulk changes. Python standard library only, tested in CI |
 
 ### 🛠️ What I've built
