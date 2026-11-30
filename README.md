@@ -32,7 +32,7 @@ I run my day-to-day engineering through a team of AI agents: one lead session th
 | 🏛️ **Government open data portal** | Delivered for the Province of Ontario across 67 ministries |
 | 🤖 **Live analytics + Discord bot** | Community dashboards and bot on serverless infrastructure (public, pinned below) |
 
-Most of this work lives in private repositories. The commit history shows on my graph, and I'm happy to walk through code on request.
+Most of this work is public in my [repositories](https://github.com/warbuxx87?tab=repositories), and I'm happy to walk through any of it.
 
 ### 🧰 Stack
 
